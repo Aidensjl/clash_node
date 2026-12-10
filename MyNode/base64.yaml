@@ -1,15 +1,115 @@
 proxies:
-- name: 🇩🇪DE_2|854KB/s
+- name: 🇫🇷FR_1|1.0MB/s
+  type: hysteria
+  server: 62.210.70.191
+  port: 24667
+  alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: 55 Mbps
+  protocol: udp
+  skip-cert-verify: true
+  up: 11 Mbps
+  sni: bing.com
+  servername: bing.com
+- name: 🇩🇪DE_1|2.7MB/s
+  type: ss
+  server: 47.254.149.88
+  port: 443
+  cipher: auto
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y%3D
+- name: 🇹🇼TW_1|1.7MB/s
+  type: anytls
+  server: er8u54dh.df6h451rh.xin
+  port: 443
+  password: 2902c46c8493
+  skip-cert-verify: true
+  sni: px.ads.linkedin.com
+  udp: true
+  servername: px.ads.linkedin.com
+- name: 🇷🇺RU_1|1.2MB/s
   type: vless
-  server: free.fugui.lol
-  port: 19482
-  uuid: 36edddde-95f7-4f30-966e-6c19c737ef55
+  server: ru1.meowcat.me
+  port: 443
+  uuid: 9a14a0b0-fe92-4d5e-aeb6-2367c8440207
   tls: true
-  servername: swdist.apple.com
-  flow: xtls-rprx-vision
-  client-fingerprint: ios
+  servername: ru1.meowcat.me
+  client-fingerprint: chrome
+  alpn:
+  - h2
   skip-cert-verify: false
-  reality-opts:
-    public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
-    short-id: fa514b83
+  network: tcp
+- name: 🇺🇸US_1|681KB/s
+  type: vless
+  server: 104.21.73.135
+  port: 80
+  uuid: 50414e45-4c5f-5a45-5553-7bac159e3b40
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    headers:
+      Host: web-app-ji3j1z.app-wuuhuw.workers.dev
+    path: /api/ws
+- name: 🇳🇱NL_3|990KB/s
+  type: vless
+  server: api.ferrin.uk
+  port: 443
+  uuid: 96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50
+  tls: true
+  servername: 96c7d0b7.ferrin.uk
+  client-fingerprint: firefox
+  alpn:
+  - h2
+  skip-cert-verify: false
+  network: tcp
+- name: 🇺🇸US_4|1.0MB/s
+  type: hysteria
+  server: 38.6.222.132
+  port: 11008
+  alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: '55'
+  skip-cert-verify: true
+  up: '11'
+  sni: bing.com
+  protocol: udp
+  servername: bing.com
+- name: 🇳🇱NL_4|2.2MB/s
+  type: vless
+  server: crazy.nursatkurylys.kz
+  port: 443
+  uuid: 83fa2b85-20ae-4905-ae8d-1f5487918612
+  tls: true
+  servername: crazy.nursatkurylys.kz
+  client-fingerprint: chrome
+  alpn:
+  - http/1.1
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    headers:
+      Host: crazy.nursatkurylys.kz
+    path: /api/v4/f9853951e81cad0a
+- name: 🇱🇻LV_1|2.0MB/s
+  type: vless
+  server: 196.240.7.2
+  port: 443
+  uuid: 96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50
+  tls: true
+  servername: 96c7d0b7.ferrin.uk
+  client-fingerprint: chrome
+  alpn:
+  - h2
+  skip-cert-verify: false
+  network: tcp
+- name: 🇳🇱NL_5|1.6MB/s
+  type: vless
+  server: ru-nltw1.wemakecode.ru
+  port: 443
+  uuid: 8b068a65-22c3-47bc-9adf-177cb7b96b8d
+  tls: true
+  servername: ru-nltw1.wemakecode.ru
+  client-fingerprint: chrome
+  skip-cert-verify: false
   network: tcp
