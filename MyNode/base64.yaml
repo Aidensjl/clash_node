@@ -1,24 +1,176 @@
 proxies:
-- name: 🇫🇷FR_1|1.0MB/s
-  type: hysteria
-  server: 62.210.70.191
-  port: 24667
-  alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: 55 Mbps
-  protocol: udp
-  skip-cert-verify: true
-  up: 11 Mbps
-  sni: bing.com
-  servername: bing.com
-- name: 🇩🇪DE_1|2.7MB/s
+- name: 🇩🇪DE_1|2.8MB/s
   type: ss
-  server: 47.254.149.88
+  server: 13.36.234.143
   port: 443
   cipher: auto
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y%3D
-- name: 🇹🇼TW_1|1.7MB/s
+- name: 🇹🇷TR_1|2.2MB/s
+  type: ss
+  server: tr.subscriptionservice.ir
+  port: 2089
+  cipher: chacha20-ietf-poly1305
+  password: bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH
+- name: 🇳🇱NL_1|600KB/s
+  type: vless
+  server: foriran.captain-na.com
+  port: 49448
+  uuid: 0aee6f21-b9cc-47e4-a447-c83d0976d57c
+  tls: true
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+  skip-cert-verify: false
+  reality-opts:
+    public-key: NfFW9fJiDRgE8y9wzlkW1YiSu8zc-cG6h04o6UBdUkY
+    short-id: 896ca4
+  network: tcp
+- name: 🇹🇷TR_2|1.7MB/s
+  type: vless
+  server: tr.subscriptionservice.ir
+  port: 8443
+  uuid: 1f34b473-d499-486b-ab48-a8eb31c9b03f
+  skip-cert-verify: false
+  network: tcp
+- name: 🇹🇷TR_3|2.2MB/s
+  type: vless
+  server: tr.subscriptionservice.ir
+  port: 8443
+  uuid: 2806c236-e19f-44f3-b60f-83e0a2f50211
+  skip-cert-verify: false
+  network: tcp
+- name: 🇹🇷TR_4|1.3MB/s
+  type: vless
+  server: tr.subscriptionservice.ir
+  port: 8443
+  uuid: 2c13e06f-278f-4ec4-a1d7-8094d1dc4277
+  skip-cert-verify: false
+  network: tcp
+- name: 🇳🇱NL_2|909KB/s
+  type: vless
+  server: 196.242.10.27
+  port: 443
+  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
+  tls: true
+  servername: 8d3887t.nl25.h1clayd.shop
+  client-fingerprint: chrome
+  skip-cert-verify: false
+  reality-opts:
+    public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
+    short-id: 3c32e1d148f1b29c
+  network: tcp
+- name: 🇹🇷TR_5|2.3MB/s
+  type: vless
+  server: tr.subscriptionservice.ir
+  port: 8443
+  uuid: 3e45751e-f658-4de4-a2da-66a2f0f18cee
+  skip-cert-verify: false
+  network: tcp
+- name: 🇹🇷TR_6|2.6MB/s
+  type: vless
+  server: tr.subscriptionservice.ir
+  port: 8443
+  uuid: 525d0004-f81a-49bb-bfab-4fe8e1a8b1ae
+  skip-cert-verify: false
+  network: tcp
+- name: 🇹🇷TR_7|1.8MB/s
+  type: vless
+  server: tr.subscriptionservice.ir
+  port: 8443
+  uuid: 52ecd916-ded6-4668-a572-8f40c5936875
+  skip-cert-verify: false
+  network: tcp
+- name: 🇹🇷TR_8|989KB/s
+  type: vless
+  server: tr.subscriptionservice.ir
+  port: 8443
+  uuid: 5d5b329e-857c-4403-85ab-ef32e3251496
+  skip-cert-verify: false
+  network: tcp
+- name: 🇱🇹LT_1|824KB/s
+  type: vless
+  server: 45.15.179.54
+  port: 443
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+  tls: true
+  servername: bdc5a0t.lt4.h1clayd.click
+  client-fingerprint: chrome
+  skip-cert-verify: false
+  reality-opts:
+    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
+    short-id: 0b7a02ad3ef5b4e3
+  network: tcp
+- name: 🇹🇷TR_9|977KB/s
+  type: vless
+  server: tr.subscriptionservice.ir
+  port: 8443
+  uuid: c297349a-02e0-435e-99e9-d6364cba6afd
+  skip-cert-verify: false
+  network: tcp
+- name: 🇹🇷TR_10|2.4MB/s
+  type: vless
+  server: tr.subscriptionservice.ir
+  port: 8443
+  uuid: e63564af-8695-442a-9ca4-b7f2ef74c46e
+  skip-cert-verify: false
+  network: tcp
+- name: 🇹🇼TW_1|3.2MB/s
+  type: anytls
+  server: rtifgjdr.df6h451rh.xin
+  port: 443
+  password: 2902c46c8493
+  skip-cert-verify: true
+  sni: docs.microsoft.com
+  udp: true
+  servername: docs.microsoft.com
+- name: 🇹🇼TW_2|554KB/s
+  type: anytls
+  server: a54ge.df6h451rh.xin
+  port: 443
+  password: 0324fbc29561
+  skip-cert-verify: true
+  sni: docs.microsoft.com
+  udp: true
+  servername: docs.microsoft.com
+- name: 🇭🇰HK_1|2.0MB/s
+  type: anytls
+  server: ibsdsf.df6h451rh.xin
+  port: 443
+  password: 2902c46c8493
+  skip-cert-verify: true
+  sni: docs.microsoft.com
+  udp: true
+  servername: docs.microsoft.com
+- name: 🇺🇸US_1|767KB/s
+  type: anytls
+  server: sdf65h46wr.df6h451rh.xin
+  port: 443
+  password: 0324fbc29561
+  skip-cert-verify: true
+  sni: sdf65h46wr.df6h451rh.xin
+  udp: true
+  servername: sdf65h46wr.df6h451rh.xin
+- name: 🇳🇱NL_3|1.5MB/s
+  type: vless
+  server: 201.34.142.108
+  port: 443
+  uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
+  tls: true
+  servername: 201.34.142.108
+  client-fingerprint: chrome
+  skip-cert-verify: false
+  network: tcp
+- name: 🇺🇸US_2|1.9MB/s
+  type: vless
+  server: y3.20260721-17bd-4f96-bd76-6bc5ef00a26e.ccwu.cc
+  port: 443
+  uuid: 03e379c4-3598-4741-a67f-3736b5c394d0
+  tls: true
+  servername: y3.20260721-17bd-4f96-bd76-6bc5ef00a26e.ccwu.cc
+  client-fingerprint: chrome
+  alpn:
+  - h3
+  skip-cert-verify: false
+  network: tcp
+- name: 🇹🇼TW_3|2.3MB/s
   type: anytls
   server: er8u54dh.df6h451rh.xin
   port: 443
@@ -27,89 +179,37 @@ proxies:
   sni: px.ads.linkedin.com
   udp: true
   servername: px.ads.linkedin.com
-- name: 🇷🇺RU_1|1.2MB/s
+- name: 🇻🇳VN_1|4.1MB/s
   type: vless
-  server: ru1.meowcat.me
-  port: 443
-  uuid: 9a14a0b0-fe92-4d5e-aeb6-2367c8440207
+  server: kir4.crackerbinam.org
+  port: 25272
+  uuid: f592a058-bfb6-447e-b849-fd169b65b301
   tls: true
-  servername: ru1.meowcat.me
+  servername: www.cloudflare.com
   client-fingerprint: chrome
-  alpn:
-  - h2
   skip-cert-verify: false
+  reality-opts:
+    public-key: G5fbtso9OktJfpHqg7demmUt8zfjnnEAL_QDRqvOzEU
+    short-id: f3a10622fe
   network: tcp
-- name: 🇺🇸US_1|681KB/s
-  type: vless
-  server: 104.21.73.135
-  port: 80
-  uuid: 50414e45-4c5f-5a45-5553-7bac159e3b40
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    headers:
-      Host: web-app-ji3j1z.app-wuuhuw.workers.dev
-    path: /api/ws
-- name: 🇳🇱NL_3|990KB/s
-  type: vless
-  server: api.ferrin.uk
-  port: 443
-  uuid: 96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50
-  tls: true
-  servername: 96c7d0b7.ferrin.uk
-  client-fingerprint: firefox
-  alpn:
-  - h2
-  skip-cert-verify: false
-  network: tcp
-- name: 🇺🇸US_4|1.0MB/s
-  type: hysteria
-  server: 38.6.222.132
-  port: 11008
-  alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '55'
+- name: 🇷🇺RU_1|3.0MB/s
+  type: hysteria2
+  server: 103.88.243.142
+  port: 11592
+  password: 41edb44c8e
   skip-cert-verify: true
-  up: '11'
-  sni: bing.com
-  protocol: udp
-  servername: bing.com
-- name: 🇳🇱NL_4|2.2MB/s
+  sni: srv-17e124.21freedom.net
+  servername: srv-17e124.21freedom.net
+- name: 🇸🇪SE_1|957KB/s
   type: vless
-  server: crazy.nursatkurylys.kz
+  server: 136.148.219.215
   port: 443
-  uuid: 83fa2b85-20ae-4905-ae8d-1f5487918612
+  uuid: d15522ca-4673-47a8-8b05-fdbb00cc2ab1
   tls: true
-  servername: crazy.nursatkurylys.kz
-  client-fingerprint: chrome
-  alpn:
-  - http/1.1
+  servername: samtalsrum.mooo.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
   skip-cert-verify: false
-  network: ws
-  ws-opts:
-    headers:
-      Host: crazy.nursatkurylys.kz
-    path: /api/v4/f9853951e81cad0a
-- name: 🇱🇻LV_1|2.0MB/s
-  type: vless
-  server: 196.240.7.2
-  port: 443
-  uuid: 96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50
-  tls: true
-  servername: 96c7d0b7.ferrin.uk
-  client-fingerprint: chrome
-  alpn:
-  - h2
-  skip-cert-verify: false
-  network: tcp
-- name: 🇳🇱NL_5|1.6MB/s
-  type: vless
-  server: ru-nltw1.wemakecode.ru
-  port: 443
-  uuid: 8b068a65-22c3-47bc-9adf-177cb7b96b8d
-  tls: true
-  servername: ru-nltw1.wemakecode.ru
-  client-fingerprint: chrome
-  skip-cert-verify: false
+  reality-opts:
+    public-key: W_Gh2SipeptUT6nDrxghHTWJRx4Je0A0VWEa3GZZmDc
   network: tcp
