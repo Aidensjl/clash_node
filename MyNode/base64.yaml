@@ -1,7 +1,48 @@
 proxies:
-- name: 🇷🇺RU_1|1.4MB/s
+- name: 🇷🇺RU_1|2.9MB/s
   type: hysteria2
   server: 103.88.243.142
   port: 11592
   password: 41edb44c8e
   skip-cert-verify: true
+  sni: srv-17e124.21freedom.net
+  servername: srv-17e124.21freedom.net
+- name: 🇫🇮FI_1|556KB/s
+  type: vless
+  server: swe4.mlbaz.ir
+  port: 8880
+  uuid: 719b9ff5-1b25-47a1-8ff1-8d8109246c7c
+  skip-cert-verify: false
+  network: tcp
+- name: 🇳🇱NL_1|728KB/s
+  type: vless
+  server: 196.240.6.120
+  port: 443
+  uuid: 20be5387-ac14-45ea-a9d5-9ceb89eb64da
+  tls: true
+  servername: 20be5387.ferrin.uk
+  client-fingerprint: firefox
+  skip-cert-verify: false
+  network: tcp
+- name: 🇳🇱NL_2|1.9MB/s
+  type: vless
+  server: 201.34.142.108
+  port: 443
+  uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
+  tls: true
+  client-fingerprint: chrome
+  skip-cert-verify: false
+  network: tcp
+- name: 🇺🇸US_1|934KB/s
+  type: hysteria
+  server: 38.6.222.132
+  port: 11008
+  alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: '55'
+  protocol: udp
+  skip-cert-verify: true
+  up: '11'
+  sni: bing.com
+  servername: bing.com
