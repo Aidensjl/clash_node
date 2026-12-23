@@ -1,5 +1,5 @@
 proxies:
-- name: 🇫🇷FR_1|815KB/s
+- name: 🇫🇷FR_1|1.1MB/s
   type: hysteria
   server: 195.154.44.227
   port: 55668
@@ -10,7 +10,7 @@ proxies:
   skip-cert-verify: true
   up: '20'
   protocol: udp
-- name: 🇺🇸US_1|816KB/s
+- name: 🇺🇸US_1|1.1MB/s
   type: hysteria
   server: 204.202.24.20
   port: 35678
@@ -25,6 +25,18 @@ proxies:
   servername: www.bing.com
 - name: 🇺🇸US_2|1.2MB/s
   type: hysteria
+  server: 204.202.24.20
+  port: 35678
+  alpn:
+  - h3
+  down: '100'
+  skip-cert-verify: true
+  up: '100'
+  sni: www.bing.com
+  protocol: udp
+  servername: www.bing.com
+- name: 🇺🇸US_3|655KB/s
+  type: hysteria
   server: 137.175.82.41
   port: 25673
   alpn:
@@ -36,30 +48,3 @@ proxies:
   up: 11 Mbps
   sni: bing.com
   servername: bing.com
-- name: 🇧🇪BE_1|539KB/s
-  type: vmess
-  server: 82.152.192.177
-  port: 1270
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  tls: true
-  alterId: 0
-  servername: xmfhlpy.com
-- name: 🇩🇪DE_2|1.2MB/s
-  type: vmess
-  server: 82.153.62.162
-  port: 1270
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  tls: true
-  alterId: 0
-  servername: xmfhlpy.com
-- name: 🇲🇽MX_1|795KB/s
-  type: vmess
-  server: 151.242.20.24
-  port: 11371
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  tls: true
-  alterId: 0
-  servername: xmfhlpy.com
