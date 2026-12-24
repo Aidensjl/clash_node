@@ -1,34 +1,43 @@
 proxies:
-- name: 🇲🇽MX_1|1.3MB/s
-  type: vmess
-  server: 151.242.20.8
-  port: 1270
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇩🇪DE_1|2.2MB/s
+  type: vless
+  server: 130.17.13.115
+  port: 443
+  uuid: 92e8d9dc-8e3b-4f81-a278-d18c6bf1b962
   tls: true
-  alterId: 0
-  servername: xmfhlpy.com
-- name: 🇺🇸US_1|908KB/s
-  type: hysteria
-  server: 204.202.24.21
-  port: 35678
+  servername: app-base-njw3ky.pages.dev
+  client-fingerprint: chrome
   alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '20'
-  skip-cert-verify: true
-  up: '20'
-  protocol: udp
-- name: 🇺🇸US_2|684KB/s
-  type: hysteria
-  server: 204.202.24.21
-  port: 35678
+  - http/1.1
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    headers:
+      Host: app-base-njw3ky.pages.dev
+    path: /ws?ip=130.17.13.115:443
+- name: 🇺🇸US_1|665KB/s
+  type: trojan
+  server: 108.62.160.192
+  port: 8443
+  password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
+  sni: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
+  network: ws
   alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: 20 Mbps
-  protocol: udp
-  skip-cert-verify: true
-  up: 20 Mbps
-  sni: www.bing.com
-  servername: www.bing.com
+  - http/1.1
+  fingerprint: chrome
+  ws-opts:
+    path: /tr/xgIpW572ghv1vWk0aW9?ed=2560
+  servername: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
+- name: 🇺🇸US_2|666KB/s
+  type: trojan
+  server: 188.114.96.3
+  port: 2096
+  password: vP!XvZBNdw.e*ddSgmH!
+  sni: n0q4XPrJ2D4X4PRCQ29L8JKCZd0.pAGES.dev
+  network: ws
+  alpn:
+  - http/1.1
+  fingerprint: chrome
+  ws-opts:
+    path: /tr/ZFttmjSqvda5ohOQ?ed=2560
+  servername: n0q4XPrJ2D4X4PRCQ29L8JKCZd0.pAGES.dev
