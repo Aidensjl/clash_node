@@ -1,16 +1,42 @@
 proxies:
-- name: 🇫🇷FR_1|703KB/s
-  type: hysteria
-  server: 195.154.44.227
-  port: 55668
-  alpn:
-  - h3
-  auth-str: github.com/Alvin9999-newpac/fanqiang
-  down: '20'
-  skip-cert-verify: true
-  up: '20'
-  protocol: udp
-- name: 🇧🇷BR_1|625KB/s
+- name: 🇧🇷BR_1|1.6MB/s
+  type: vless
+  server: 151.244.213.25
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: random
+  skip-cert-verify: false
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  network: tcp
+- name: 🇵🇱PL_1|1.9MB/s
+  type: vless
+  server: 178.20.46.61
+  port: 2053
+  uuid: ec25f1e3-9a28-4222-ab0e-1f2d8ac8d426
+  tls: true
+  servername: spbu.ru
+  flow: xtls-rprx-vision
+  client-fingerprint: qq
+  skip-cert-verify: false
+  reality-opts:
+    public-key: e-PWE_TTSNjorZpA48yifjGLdzNnlo04IVDOzVHKNnQ
+    short-id: be6f7f3b9e3a816c
+  network: tcp
+- name: 🇧🇷BR_2|1.0MB/s
+  type: vmess
+  server: 151.244.213.33
+  port: 11371
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: 🇧🇷BR_3|1.7MB/s
   type: vless
   server: 151.244.213.7
   port: 52014
