@@ -1,31 +1,155 @@
 proxies:
-- name: 🇺🇸US_1|571KB/s
+- name: 🇩🇪DE_1|2.9MB/s
+  type: hysteria2
+  server: 89.163.239.238
+  port: 8444
+  password: capadm541bb988:fWmRfOcUWJW7wS1SGhbAI1wv
+  skip-cert-verify: true
+  sni: vpn.local
+  obfs: salamander
+  obfs-password: 3EVwb0oCVHdstdqF
+  servername: vpn.local
+- name: 🇫🇷FR_1|1.1MB/s
   type: hysteria
-  server: 204.202.24.20
-  port: 35678
+  server: 195.154.44.227
+  port: 55668
   alpn:
   - h3
-  down: '100'
+  auth-str: github.com/Alvin9999-newpac/fanqiang
+  down: '20'
   skip-cert-verify: true
-  up: '100'
+  up: '20'
   protocol: udp
-- name: 🇺🇸US_2|615KB/s
+- name: 🇫🇷FR_2|1.1MB/s
+  type: hysteria
+  server: 62.210.70.191
+  port: 24667
+  alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: '55'
+  protocol: udp
+  skip-cert-verify: true
+  up: '11'
+- name: 🇭🇰HK_1|646KB/s
+  type: vless
+  server: 202.85.53.7
+  port: 48826
+  uuid: c190fa36-269d-4de8-9a34-79125242f061
+  servername: 202.85.53.7
+  client-fingerprint: chrome
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    headers:
+      Host: 202.85.53.7
+    path: /
+- name: 🇳🇱NL_1|2.2MB/s
+  type: vless
+  server: 164.37.224.249
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  tls: true
+  servername: 80cb66x.nl13.h1clayd.click
+  client-fingerprint: qq
+  skip-cert-verify: false
+  reality-opts:
+    public-key: jhVdP7NFUaEXGfrmOqJlMCHTvqn3fymbzPfPT6NO4i0
+    short-id: f72d4a2c7cbbacb1
+  network: tcp
+- name: ❓Other_1|1.6MB/s
+  type: hysteria2
+  server: 172.233.38.94
+  port: 47751
+  password: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
+  skip-cert-verify: true
+  sni: api.push.apple.com
+  obfs: salamander
+  obfs-password: wyoOcudctAvHXATWFq6_2dNYgOD3htWY
+  servername: api.push.apple.com
+- name: 🇺🇸US_1|2.1MB/s
+  type: vmess
+  server: 163.192.11.87
+  port: 2086
+  cipher: auto
+  uuid: d42471c0-1e0a-49f2-888c-3629869e4d78
+  tls: false
+  alterId: 0
+  network: ws
+  ws-opts:
+    path: /d42471c0-1e0a-49f2-888c-3629869e4d78-vm
+    headers:
+      Host: www.bing.com
+- name: 🇫🇷FR_3|1018KB/s
+  type: hysteria
+  server: 163.172.117.163
+  port: 36699
+  alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: '55'
+  protocol: udp
+  skip-cert-verify: true
+  up: '11'
+- name: 🇨🇦CA_1|1.5MB/s
+  type: hysteria2
+  server: 66.70.179.198
+  port: 8444
+  password: capadm0121188a:7GwCxrA3X6hhmf5ivbcHqNUl
+  skip-cert-verify: true
+  sni: vpn.local
+  obfs: salamander
+  obfs-password: KCxd7iT2uwrrWvLM
+  servername: vpn.local
+- name: 🇺🇸US_2|880KB/s
   type: hysteria
   server: 204.202.24.21
   port: 35678
   alpn:
   - h3
+  auth-str: dongtaiwang.com
   down: '20'
+  protocol: udp
   skip-cert-verify: true
   up: '20'
-  protocol: udp
-- name: 🇸🇬SG_1|3.9MB/s
+- name: 🇺🇸US_4|3.4MB/s
   type: hysteria2
-  server: 66.42.62.253
+  server: cn2-1.biuioi.eu.org
   port: 443
-  password: lcukeQcjj91y5esgo4RzHjczY4Dv4UJy
-  skip-cert-verify: true
-  sni: www.cloudflare.com
+  password: d5wo6l4OL1XFFKvuPsdgQ1RzA2y5Q3ogsgPtDGzshrU
+  sni: cn2-1.biuioi.eu.org
   obfs: salamander
-  obfs-password: DjFbPdJgVUbY3WtH3TgAn6T5Mkxqw6OY
-  servername: www.cloudflare.com
+  obfs-password: leFUknfESapoVBKprUHdvzumlf_E7KprhAFwOAsgnGI
+  servername: cn2-1.biuioi.eu.org
+- name: 🇯🇵JP_2|2.6MB/s
+  type: vless
+  server: x.jimobenpao.com
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  tls: true
+  servername: x.jimobenpao.com
+  client-fingerprint: chrome
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+- name: 🇧🇾BY_1|2.2MB/s
+  type: vless
+  server: 134.17.14.102
+  port: 443
+  uuid: 8d562809-fcba-4612-a8bb-e5e008c36112
+  tls: true
+  servername: byw-3.avito.business
+  client-fingerprint: firefox
+  alpn:
+  - h2
+  skip-cert-verify: false
+  network: tcp
+- name: 🇰🇷KR_1|2.0MB/s
+  type: hysteria2
+  server: 203.231.242.24
+  port: 38443
+  password: nOHezw6rOD0TP_oLHsSJaw
+  skip-cert-verify: true
+  sni: www.bing.com
+  servername: www.bing.com
