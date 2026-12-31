@@ -1,48 +1,40 @@
 proxies:
-- name: 🇳🇱NL_1|2.6MB/s
-  type: ss
-  server: a-3f5364904830.cuivert.ir
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo
-- name: 🇵🇱PL_1|981KB/s
-  type: vless
-  server: 177.202.71.170
-  port: 443
-  uuid: 06285b43-b428-4512-9e49-715154406d4a
-  tls: true
-  servername: plcdn-a1.msemse.ru
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  skip-cert-verify: false
-  reality-opts:
-    public-key: 0pHfu_qLUW9ZwWoc-XD86zA3eunem5_xCptVmBs3lTA
-    short-id: 58b281371fb21d07
-  network: tcp
-- name: 🇫🇷FR_1|903KB/s
+- name: 🇫🇷FR_1|636KB/s
+  type: hysteria
+  server: 163.172.117.163
+  port: 36699
+  alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: '55'
+  protocol: udp
+  skip-cert-verify: true
+  up: '11'
+- name: 🇫🇷FR_2|1.3MB/s
+  type: hysteria
+  server: 62.210.70.191
+  port: 24667
+  alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: '55'
+  skip-cert-verify: true
+  up: '11'
+  protocol: udp
+- name: 🇫🇷FR_3|681KB/s
   type: hysteria
   server: 195.154.44.227
   port: 55668
   alpn:
   - h3
+  auth-str: github.com/Alvin9999-newpac/fanqiang
   down: '20'
+  protocol: udp
   skip-cert-verify: true
   up: '20'
-  protocol: udp
-- name: 🇷🇴RO_1|1.1MB/s
-  type: vless
-  server: 82.148.239.211
+- name: 🇳🇱NL_2|1.0MB/s
+  type: ss
+  server: a-3f5364904830.cuivert.ir
   port: 443
-  uuid: bbc9327b-666a-42c2-b6df-0e41f4ca2322
-  tls: true
-  servername: de10-ru.node.aleque-cdn.net
-  client-fingerprint: firefox
-  alpn:
-  - h2
-  - http/1.1
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    headers:
-      Host: de10-ru.node.aleque-cdn.net
-    path: /entry/aleque/de10
+  cipher: chacha20-ietf-poly1305
+  password: gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo
