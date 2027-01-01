@@ -1,42 +1,5 @@
 proxies:
-- name: 🇪🇪EE_1|1.9MB/s
-  type: vless
-  server: 132.243.65.220
-  port: 8443
-  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
-  tls: true
-  servername: ee3.relayhub.icu
-  client-fingerprint: chrome
-  alpn:
-  - h2
-  - http/1.1
-  skip-cert-verify: false
-  network: tcp
-- name: 🇩🇪DE_1|2.2MB/s
-  type: vless
-  server: 48.102.236.10
-  port: 2083
-  uuid: e0e7d2a0-e6a7-4d36-9d47-9c294ee7f072
-  tls: true
-  servername: speedtestmark.com
-  client-fingerprint: chrome
-  alpn:
-  - http/1.1
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /vless-ws
-- name: 🇺🇸US_1|1.4MB/s
-  type: hysteria
-  server: 204.202.24.22
-  port: 35678
-  alpn:
-  - h3
-  down: '20'
-  skip-cert-verify: true
-  up: '20'
-  protocol: udp
-- name: 🇺🇸US_2|1.3MB/s
+- name: 🇺🇸US_2|580KB/s
   type: hysteria
   server: 204.202.24.21
   port: 35678
@@ -46,94 +9,15 @@ proxies:
   skip-cert-verify: true
   up: '20'
   protocol: udp
-- name: 🇵🇱PL_1|1.4MB/s
-  type: vless
-  server: 82.41.162.99
-  port: 443
-  uuid: 8bb9eb74-b75c-42a5-8679-eec47e8169ec
-  tls: true
-  servername: 19636dx.pl15.hollins.pics
-  client-fingerprint: chrome
-  skip-cert-verify: false
-  reality-opts:
-    public-key: ildGPZpxpu1jNk2WeZS5_pOU_z5UkiaxIXEO7GdpazM
-    short-id: 466cbc3ae8aac71c
-  network: tcp
-- name: 🇺🇸US_3|1.0MB/s
+- name: 🇺🇸US_3|586KB/s
   type: hysteria
-  server: 204.202.24.20
+  server: 204.202.24.22
   port: 35678
   alpn:
   - h3
-  auth-str: dongtaiwang.com
-  down: '100'
-  protocol: udp
+  down: '20'
   skip-cert-verify: true
-  up: '100'
-- name: 🇷🇺RU_1|1.8MB/s
-  type: vless
-  server: 185.126.66.103
-  port: 8444
-  uuid: 68e18236-7c1d-4649-b7a1-34a530e50b16
-  tls: true
-  servername: ru-366-72e2.tunel-to-russia.site
-  client-fingerprint: firefox
-  alpn:
-  - h2
-  - http/1.1
-  skip-cert-verify: false
-  network: tcp
-- name: 🇬🇧GB_1|2.3MB/s
-  type: vless
-  server: yc-usa.usel.pro
-  port: 18443
-  uuid: 45539bdd-e3d4-4104-b9f1-e46019c91615
-  tls: true
-  servername: yc-origin-usa.usel.pro
-  client-fingerprint: chrome
-  skip-cert-verify: false
-  network: tcp
-- name: 🇺🇸US_5|786KB/s
-  type: vless
-  server: minimize-evenness.cdn-content.com
-  port: 443
-  uuid: 72a258a9-281d-41ae-a9d9-2247064923e0
-  tls: true
-  servername: minimize-evenness.cdn-content.com
-  client-fingerprint: chrome
-  alpn:
-  - http/1.1
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    headers:
-      Host: minimize-evenness.cdn-content.com
-    path: /ws
-- name: 🇨🇱CL_1|1.1MB/s
-  type: vless
-  server: 207.210.103.16
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-  client-fingerprint: random
-  skip-cert-verify: false
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  network: tcp
-- name: 🇺🇸US_6|3.3MB/s
-  type: vless
-  server: 151.101.1.242
-  port: 443
-  uuid: 9b733a43-cf91-4ba0-bd76-6ca8b42e827a
-  tls: true
-  servername: piracy-android.video-streams.org
-  client-fingerprint: firefox
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    headers:
-      Host: piracy-android.video-streams.org
-    path: /ws
+  up: '20'
+  sni: www.bing.com
+  protocol: udp
+  servername: www.bing.com
