@@ -1,81 +1,17 @@
 proxies:
-- name: 🇳🇱NL_1|1.1MB/s
-  type: vless
-  server: 141.0.187.228
-  port: 2083
-  uuid: 71b9b927-f2bd-4443-bd61-85518410be69
-  tls: true
+- name: ❓Other_1|1.5MB/s
+  type: hysteria2
+  server: 141.0.187.113
+  port: 8443
+  password: 62850eab-7d07-4bba-a589-59a2007d67c9
+  skip-cert-verify: true
+  sni: speedtestmark.com
   servername: speedtestmark.com
-  client-fingerprint: chrome
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /vless-ws
-- name: 🇵🇹PT_1|579KB/s
-  type: vmess
-  server: 185.222.203.17
-  port: 1270
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  tls: true
-  alterId: 0
-  servername: xmfhlpy.com
-- name: 🇫🇷FR_1|1.2MB/s
-  type: hysteria
-  server: 62.210.70.191
-  port: 24667
-  alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '55'
+- name: 🇱🇻LV_1|1.6MB/s
+  type: hysteria2
+  server: 31.76.104.171
+  port: 8443
+  password: 641cef13-b3da-41c3-addf-7785073a8cc3
   skip-cert-verify: true
-  up: '11'
-  protocol: udp
-- name: 🇫🇷FR_2|1.1MB/s
-  type: hysteria
-  server: 195.154.44.227
-  port: 55668
-  alpn:
-  - h3
-  auth-str: github.com/Alvin9999-newpac/fanqiang
-  down: '20'
-  protocol: udp
-  skip-cert-verify: true
-  up: '20'
-- name: 🇵🇹PT_2|1.2MB/s
-  type: vmess
-  server: 185.222.203.17
-  port: 1270
-  cipher: auto
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  tls: true
-  alterId: 0
-  servername: xmfhlpy.com
-- name: 🇩🇪DE_1|922KB/s
-  type: vless
-  server: sos.v4.rnpteam.com
-  port: 443
-  uuid: 55952c88-c044-4775-a20b-b50ef86b13f2
-  tls: true
-  servername: force2-xn.lorqina.ir
-  client-fingerprint: chrome
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    headers:
-      Host: force2-xn.lorqina.ir
-    path: /
-- name: 🇳🇴NO_1|1.2MB/s
-  type: vless
-  server: 84.75.165.25
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  skip-cert-verify: false
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  network: tcp
+  sni: speedtestmark.com
+  servername: speedtestmark.com
