@@ -1,253 +1,81 @@
 proxies:
-- name: 🇺🇸US_1|862KB/s
+- name: 🇳🇱NL_1|1.1MB/s
+  type: vless
+  server: 141.0.187.228
+  port: 2083
+  uuid: 71b9b927-f2bd-4443-bd61-85518410be69
+  tls: true
+  servername: speedtestmark.com
+  client-fingerprint: chrome
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /vless-ws
+- name: 🇵🇹PT_1|579KB/s
+  type: vmess
+  server: 185.222.203.17
+  port: 1270
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: 🇫🇷FR_1|1.2MB/s
   type: hysteria
-  server: 137.175.82.42
-  port: 20022
+  server: 62.210.70.191
+  port: 24667
   alpn:
   - h3
+  auth-str: dongtaiwang.com
+  down: '55'
+  skip-cert-verify: true
+  up: '11'
+  protocol: udp
+- name: 🇫🇷FR_2|1.1MB/s
+  type: hysteria
+  server: 195.154.44.227
+  port: 55668
+  alpn:
+  - h3
+  auth-str: github.com/Alvin9999-newpac/fanqiang
   down: '20'
   protocol: udp
   skip-cert-verify: true
   up: '20'
-- name: 🇺🇸US_2|688KB/s
-  type: hysteria
-  server: 137.175.82.41
-  port: 25673
-  alpn:
-  - h3
-  down: '55'
-  skip-cert-verify: true
-  up: '11'
-  protocol: udp
-- name: 🇺🇸US_3|894KB/s
-  type: hysteria
-  server: 137.175.82.41
-  port: 25671
-  alpn:
-  - h3
-  down: '55'
-  skip-cert-verify: true
-  up: '11'
-  sni: bing.com
-  protocol: udp
-  servername: bing.com
-- name: 🇺🇸US_4|1.7MB/s
+- name: 🇵🇹PT_2|1.2MB/s
+  type: vmess
+  server: 185.222.203.17
+  port: 1270
+  cipher: auto
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  servername: xmfhlpy.com
+- name: 🇩🇪DE_1|922KB/s
   type: vless
-  server: 68.67.199.70
+  server: sos.v4.rnpteam.com
+  port: 443
+  uuid: 55952c88-c044-4775-a20b-b50ef86b13f2
+  tls: true
+  servername: force2-xn.lorqina.ir
+  client-fingerprint: chrome
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    headers:
+      Host: force2-xn.lorqina.ir
+    path: /
+- name: 🇳🇴NO_1|1.2MB/s
+  type: vless
+  server: 84.75.165.25
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   tls: true
   servername: cloudflare.com
   flow: xtls-rprx-vision
-  client-fingerprint: chrome
+  client-fingerprint: firefox
   skip-cert-verify: false
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   network: tcp
-- name: 🇺🇸US_5|1.1MB/s
-  type: hysteria
-  server: 137.175.82.41
-  port: 25674
-  alpn:
-  - h3
-  down: '20'
-  skip-cert-verify: true
-  up: '20'
-  sni: bing.com
-  protocol: udp
-  servername: bing.com
-- name: 🇺🇸US_6|1.4MB/s
-  type: vless
-  server: 68.67.199.70
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-  client-fingerprint: chrome
-  skip-cert-verify: false
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  network: tcp
-- name: 🇺🇸US_7|620KB/s
-  type: vless
-  server: 38.91.106.78
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-  client-fingerprint: chrome
-  skip-cert-verify: false
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  network: tcp
-- name: 🇺🇸US_8|728KB/s
-  type: hysteria
-  server: 137.175.82.43
-  port: 25672
-  alpn:
-  - h3
-  down: '55'
-  skip-cert-verify: true
-  up: '11'
-  sni: bing.com
-  protocol: udp
-  servername: bing.com
-- name: 🇺🇸US_9|523KB/s
-  type: hysteria
-  server: 38.174.184.195
-  port: 25674
-  alpn:
-  - h3
-  down: '20'
-  skip-cert-verify: true
-  up: '20'
-  protocol: udp
-- name: 🇺🇸US_10|717KB/s
-  type: hysteria
-  server: 137.175.82.41
-  port: 45678
-  alpn:
-  - h3
-  down: '55'
-  skip-cert-verify: true
-  up: '11'
-  protocol: udp
-- name: 🇺🇸US_11|930KB/s
-  type: hysteria
-  server: 137.175.82.41
-  port: 25671
-  alpn:
-  - h3
-  down: '55'
-  protocol: udp
-  skip-cert-verify: true
-  up: '11'
-- name: ❓Other_1|1.5MB/s
-  type: ss
-  server: 213.109.147.121
-  port: 21853
-  cipher: chacha20-ietf-poly1305
-  password: bAXUAxdMDugtgSGpm2JAzD
-- name: 🇺🇸US_12|1.6MB/s
-  type: hysteria
-  server: 137.175.82.41
-  port: 45678
-  alpn:
-  - h3
-  down: '55'
-  skip-cert-verify: true
-  up: '11'
-  sni: bing.com
-  protocol: udp
-  servername: bing.com
-- name: 🇺🇸US_13|906KB/s
-  type: hysteria
-  server: 137.175.82.42
-  port: 25671
-  alpn:
-  - h3
-  down: '55'
-  skip-cert-verify: true
-  up: '11'
-  protocol: udp
-- name: 🇺🇸US_14|1.4MB/s
-  type: hysteria
-  server: 204.202.24.20
-  port: 35678
-  alpn:
-  - h3
-  down: '100'
-  skip-cert-verify: true
-  up: '100'
-  sni: www.bing.com
-  protocol: udp
-  servername: www.bing.com
-- name: 🇺🇸US_15|1.0MB/s
-  type: hysteria
-  server: 137.175.82.44
-  port: 25673
-  alpn:
-  - h3
-  down: '55'
-  skip-cert-verify: true
-  up: '11'
-  sni: bing.com
-  protocol: udp
-  servername: bing.com
-- name: 🇺🇸US_17|1.2MB/s
-  type: hysteria
-  server: 137.175.82.41
-  port: 25673
-  alpn:
-  - h3
-  down: '55'
-  skip-cert-verify: true
-  up: '11'
-  sni: bing.com
-  protocol: udp
-  servername: bing.com
-- name: 🇩🇪DE_1|882KB/s
-  type: vless
-  server: grs2.camellora1.ir
-  port: 80
-  uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
-  skip-cert-verify: false
-  network: tcp
-- name: 🇪🇪EE_1|1.4MB/s
-  type: vless
-  server: 132.243.65.220
-  port: 8443
-  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
-  tls: true
-  servername: ee3.relayhub.icu
-  client-fingerprint: chrome
-  alpn:
-  - h2
-  - http/1.1
-  skip-cert-verify: false
-  network: tcp
-- name: 🇺🇸US_18|1.2MB/s
-  type: hysteria
-  server: 204.202.24.21
-  port: 35678
-  alpn:
-  - h3
-  down: '20'
-  skip-cert-verify: true
-  up: '20'
-  sni: www.bing.com
-  protocol: udp
-  servername: www.bing.com
-- name: 🇺🇸US_19|895KB/s
-  type: hysteria
-  server: 204.202.24.21
-  port: 35678
-  alpn:
-  - h3
-  down: '20'
-  skip-cert-verify: true
-  up: '20'
-  protocol: udp
-- name: 🇺🇸US_20|1.0MB/s
-  type: ss
-  server: 169.197.141.149
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸US_21|1.3MB/s
-  type: hysteria
-  server: 137.175.82.41
-  port: 25672
-  alpn:
-  - h3
-  down: '55'
-  skip-cert-verify: true
-  up: '11'
-  sni: bing.com
-  protocol: udp
-  servername: bing.com
